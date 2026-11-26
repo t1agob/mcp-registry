@@ -1,0 +1,22 @@
+name: pagerduty
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: monitoring
+  tags:
+    - monitoring
+    - incident-management
+    - on-call
+    - remote
+about:
+  title: PagerDuty
+  description: Manage incidents, services, schedules and on-call from your AI assistant with PagerDuty's hosted MCP server
+  icon: https://www.google.com/s2/favicons?domain=pagerduty.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.pagerduty.com/mcp
+oauth:
+  - provider: pagerduty
+    secret: pagerduty.personal_access_token
+    env: PAGERDUTY_PERSONAL_ACCESS_TOKEN
